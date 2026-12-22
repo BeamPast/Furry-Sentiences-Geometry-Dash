@@ -10,8 +10,8 @@ using namespace geode::prelude;
 static int s_inTextArea = 0;
 
 class $modify(UwUTextArea, TextArea) {
-    void setString(gd::string text) {
-        std::string result = uwuify(std::string(text), true);
+    void setString(std::string text) {
+        std::string result = uwuify(text, true);
         ++s_inTextArea;
         TextArea::setString(result);
         --s_inTextArea;
